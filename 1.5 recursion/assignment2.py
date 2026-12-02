@@ -69,9 +69,27 @@
 # print(check_palindrome("level"))   
 # print(check_palindrome("hello"))   
 
+# #######################################
+ 
+# def pallindrome(string,i,j):
+#     if i < j :
+#         if string[i] != string[j] :
+#             return False
+#     else :
+#         return True
+#     i+=1
+#     j-=1
+#     return pallindrome(string,i,j)
+# string = "faai"
+# print(pallindrome(string,0,len(string)-1))
+
 # # ##--------------------------------------------------------------------------------------------------------
 
 # Question = 4 ===>  Count a Character in a String
+
+def count_char (string,m) :
+    
+
 
 
 
