@@ -73,8 +73,3 @@
 # s2 = {"Python", "Git", "HTML"}
 # print(s1-s2)
 
-# # Q15
-# s1 = {1, 2, 3, 4}
-# s2 = {2, 3, 5}
-# s3 = {3, 4, 6}
-# print((s1.intersection(s2)).union(s1.intersection(s3))-s1.intersection(s2.intersection(s3)))
