@@ -106,11 +106,27 @@ for i in sorted(dic.keys()):
 
 dic={'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
 dic1={}
-for i in dic:
-    for j in dic[i] :
-        if j not in dic1:
-            dic1[j]=i
-        else:dic1[j]+=", "+i
-print(dic1)
 
+# for i in dic:
+#     for j in dic[i] :
+#         if j not in dic1:
+#             dic1[j]=i
+#         else:
+#             dic1[j]+=", "+i
+
+
+for key,value in dic.items():
+    for name in value :
+        if name not in dic1 :
+            dic1[name]=key
+        else:dic1[name]+=","+key
+        #     dic1[name]=[]
+        # dic1[name].append(key) 
+
+# print(dic1)
+for key,value in sorted(dic1.items()):
+    print(f"{key}:{value}")
+
+
+# ###############################################################################################################
 
