@@ -200,7 +200,7 @@
 #             print("NORMAL",end=" ")
 #     print()
 
-# # Question = 21 
+# # Question = 21 ===>   Character Repetition
 
 # string = input("Enter a string : ")
 # for i in string :
@@ -208,19 +208,167 @@
 #         print(i,end="")
 #     print()
 
-# # Question = 22 
+# # Question = 22 ===>  Character with Position
 
 # string = input("Enter a string : ")
 # for i in string:
 #     for j in range (3) :
 #         print(i,j)
 
-# # Question = 23 
+# # Question = 23 ===>  Compare Every Character
+ 
+# string = input("Enter a string : ")
+# for i in string :
+#     for j in string :
+#         if i==j :
+#             print(i,"/",j,"Same")
+#         else :
+#             print(i,"/",j,"Different")
 
-string = input("Enter a string : ")
-for i in string :
-    for j in range(len(string)):
-        if i==j :
-            print("Same")
-        else :
-            print("Different")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# # QUestion = 50  ===>  Factors of Every Number.
+
+# n = int(input("Enter a number : "))
+# for i in range (1,n+1):
+#     print(i,end=" -> ")
+#     for j in range (1,i+1):
+#         if i % j == 0:
+#             print(j,end=" ")
+#     print()
+
+
+# #################################################
+
+# a = {}
+# n = int(input("Enter a number : "))
+# for i in range (1,n+1):
+#     for j in range (1,i+1):
+#         if i % j == 0:
+#             if i not in a :
+#                 a[i]=[j]
+#             else:
+#                 a[i].append(j)
+# print(a)
+
+
+# # Question = 51 ===>  Prime Numbers Using Nested Loops.
+
+
+# n = int(input("Enter a number : "))
+# for i in range (2,n+1):
+#     c = 0
+#     for j in range(1,i+1):
+#         if i%j==0:
+#             c+=1
+#     if c==2 :
+#         print(i,end=" ")
+            
+
+# # Question = 52 ===>   Prime Factor Display.
+
+# n = int(input("Enter a number : "))
+# for i in range (2,n+1):
+#     c=0 
+#     for j in range (1,i+1):
+#         if i%j==0:
+#             c+=1
+#     if c==2:
+#         print(f"{i} -> {1},{j}")
+
+
+# # Question = 53 ===>   Common Factors .
+
+# n1 = int(input("Enter first number : "))
+# n2 = int(input("Enter second number : "))
+# for i in range (1,min(n1,n2)+1):
+#     if n1%i == 0 and n2%i == 0 :
+#         print(i,end=" ")
+
+# # Question = 54 ===> Common Multiples.
+
+# a = int(input("Enter first number : "))
+# b = int(input("Enter second number : "))
+# l = int(input("Enter limit : "))
+# li1=[]
+# li2=[]
+# i=1
+# while min(a*i,b*i) <= l :
+#     ma = a*i
+#     li1.append(ma)
+#     mb = b*i 
+#     li2.append(mb)
+#     i+=1
+# for i in li1 :
+#     for j in li2:
+#         if i==j :
+#             print(i)
+        
+# # Question = 55  ===>  Pair With Greatest Product.
+
+# n= int(input("Enter  a number : "))
+# max = 0
+# for i in range (1,n+1):
+#     for j in range (1,n+1):
+#         if max < i*j:
+#             max=i*j
+# print((i,j),end=" ")
+# print(max)
+
+# # Question = 56  ===>  Pair With Target Sum.
+
+n= int(input("Enter  a number : "))
+t=int(input("Enter a number : "))
+for i in range (1,n+1):
+    for j in range (1,n+1):
+        if i+j == t:
+            print(i,j)
+
+
+
+
+
+
+# # Question = 61  ===>  
+
+
+
+
