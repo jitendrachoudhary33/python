@@ -88,8 +88,44 @@
 
 # #################################################################################
 
-with open("./practise.txt","a+",encoding="utf-8") as file :
-    f   
+# with open("./marks.txt","r",encoding="utf-8") as file :
+#     # a=file.read()
+#     print(repr(file.readline().strip()))
+
+# #################################################################################
+# #########   SUM OF LINES AND AVERAGE ############
+# with open("./marks.txt","r",encoding="utf-8")as file:
+#     t=0
+#     c=0 
+#     for line in file:
+#         if line.strip()!="":
+#             t+=int(line)
+#             c+=1
+# with open("./result.txt","w",encoding="utf-8")as file: 
+#     file.writelines(f"Total : {t}\nAverage : {t/c}\nLines : {c}")
+
+# ####################################################
+
+# with open("./other.txt","r",encoding="utf-8") as file :
+#     d = {}
+#     hig_c = 0
+#     a = file.read().split()
+#     for i in a :
+#         d[i] = d.get(i,0)+1
+# print(d)
+# for key,value in d.items():
+#     if value>hig_c:
+#         hig_c=value
+# print("highest count is :",hig_c)
+
+########################################################
+
+
+
+
+
+
+
 
 
     

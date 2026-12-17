@@ -32,9 +32,6 @@ with open("students.txt", "a") as file:
     file.write("Amit\n")
 
 
-# INTERMEDIATE
-
-
 # Question 6 - Count Lines in a File
 
 count = 0
@@ -80,3 +77,28 @@ with open("destination.txt", "w") as file:
 
 with open("../data/marks.txt", "r") as file:
     print(file.read())
+
+# Question 11 - Separate Even and Odd Numbers
+
+with open("numbers.txt", "r") as file:
+    with open("even.txt", "w") as even_file:
+        with open("odd.txt", "w") as odd_file:
+
+            for line in file:
+                if line.strip() != "":
+                    num = int(line)
+
+                    if num % 2 == 0:
+                        even_file.write(str(num) + "\n")
+                    else:
+                        odd_file.write(str(num) + "\n")
+
+
+# Question 12 - Remove Blank Lines
+
+with open("raw.txt", "r") as file:
+    with open("clean.txt", "w") as clean_file:
+
+        for line in file:
+            if line.strip() != "":
+                clean_file.write(line)
