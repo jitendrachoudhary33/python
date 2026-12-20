@@ -116,14 +116,65 @@
 # for key,value in d.items():
 #     if value>hig_c:
 #         hig_c=value
-# print("highest count is :",hig_c)
+# # print("highest count is :",hig_c)
 
-########################################################
+# ########################################################
 
+# with open("./other.txt","r",encoding="utf-8") as file :
+#     a = file.read()
+#     lines = (a.splitlines())
+#     words = (a.split())
+#     print(lines)
+#     ch = len(a)
+#     s=f'Lines:{lines}\nWords:{words}\nCharacters:{ch}'
+# print(s)
 
+# ######################################################
 
+# import csv 
+# with open("./student.csv",'r',encoding="utf-8") as file :
+#     reader = csv.reader(file)
+#     for i in reader :
+#         print(i)
 
+###########################################################
 
+# import csv 
+# with open("./student.csv",'r',encoding='utf-8') as file :
+#     reader = csv.DictReader(file)
+#     for i in reader :
+#         print(i['name'])
+
+#############################################################
+
+# import csv
+# with open("./write.csv",'w',encoding="utf-8") as file :
+#     write = csv.writer(file)
+#     write.writerow(['name','marks'])
+
+###############################################################
+
+# import csv 
+# with open("./write.csv",'w',encoding="utf-8")as file :
+#     write = csv.writer(file)
+#     write.writerows([['name','marks'],['ravi',90]])
+
+###############################################################
+
+# import json
+# with open("./student.json",'r',encoding="utf-8")as file :
+#     reader = json.load(file)
+#     print(reader)
+
+##################################################################
+
+# import json
+# students = {"name":"jitesh","marks":90,"course":"python"} 
+# with open("./write.json",'w',encoding='utf-8')as file:
+#     json.dump(students,file,indent=4,ensure_ascii=False)
+   
+    
+    
 
 
 

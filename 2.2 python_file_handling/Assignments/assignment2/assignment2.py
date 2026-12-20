@@ -100,5 +100,24 @@
 
 import json 
 with open("./inventory.json",'r',encoding='utf-8')as file :
-    a=json.load(file)
-    print(a)
+        idd=int(input("Enter id no. : "))
+        t=int(input("Enter upadated quantity : "))
+        a=json.load(file)
+        l=[]
+        d={}
+        d2={}
+        for i in a :
+            if int(i['id']) == idd :
+                d['id']=i['id']
+                d["name"]=i['name']
+                d['quantity']=t
+            else:
+                d2['id']=i['id']
+                d2["name"]=i['name']
+                d2['quantity']=i['quantity']
+        l.extend([d,d2])
+print(l)
+                
+with open("./inventory.json",'w',encoding='utf-8')as inv_file :
+    json.dump(l,inv_file,indent=4,ensure_ascii=False)
+    
