@@ -410,6 +410,99 @@
 #         break
 #     print(i)
 
+# #########################################################
+
+# str = input("Enter a srtring : ")
+# name = ""
+# count = 0 
+# for i in str :
+#     for j in i :
+#         if i == j :
+#             name += i
+#             count += 1 
+# print(f"{count}")
+
+
+# i = 0 
+# while i > -11 :
+#     # name = "jitesh"
+#     print(i)
+#     i-=1
+#     name = "jitesh"
+# print(i)
+# print(name)
+
+
+# for i in range (1,4):
+#     # print(i)
+#     pass
+#     print(i)
+# print(i)
+
+# def add(a,b):
+#     a=3
+#     b=5
+#     # return a+b 
+#     print(a+b)
+# # print(add())
+# add()
+
+
+
+# x = -123 
+# x0 = abs(x)
+
+# rev = 0
+# while x0>0:
+#     rev = rev*10 + x0%10
+#     x0 = x0//10
+# print(rev if x>=0 else -rev)
+
+
+# ##########################################################################
+
+# dic = {}
+# for i in range(97,123):
+#     dic[chr(i)] = i-96
+# print(dic)
+
+####################33
+
+# dic = {}
+# for i in range(1,27):
+#     dic[chr(i+96)] = i
+# print(dic)
+
+###############################################################################
+
+# def prime_number(start , end):
+
+
+# print(prime_number(1,100))
+
+
+
+##############################################################################
+
+# string = input("Enter a string : ")
+# dic = {}
+# st = string[0]
+# count = 0 
+# for i in range (len(string)):
+#     if st != string[i]:
+#         dic[st]=count
+#         st = string[i]
+#         count = 0
+#     count +=1 
+# else : dic[st]=count
+# print(dic)
+# 
+# ##########################################################################
+# 
+
+
+
+
 
 
 
