@@ -98,26 +98,144 @@
 
 # ## Question = 10  ===> Update a JSON Record.
 
-import json 
-with open("./inventory.json",'r',encoding='utf-8')as file :
-        idd=int(input("Enter id no. : "))
-        t=int(input("Enter upadated quantity : "))
-        a=json.load(file)
-        l=[]
-        d={}
-        d2={}
-        for i in a :
-            if int(i['id']) == idd :
-                d['id']=i['id']
-                d["name"]=i['name']
-                d['quantity']=t
-            else:
-                d2['id']=i['id']
-                d2["name"]=i['name']
-                d2['quantity']=i['quantity']
-        l.extend([d,d2])
-print(l)
+# import json 
+# with open("./inventory.json",'r',encoding='utf-8')as file :
+#         idd=int(input("Enter id no. : "))
+#         t=int(input("Enter upadated quantity : "))
+#         a=json.load(file)
+#         l=[]
+#         d={}
+#         d2={}
+#         for i in a :
+#             if int(i['id']) == idd :
+#                 d['id']=i['id']
+#                 d["name"]=i['name']
+#                 d['quantity']=t
+#             else:
+#                 d2['id']=i['id']
+#                 d2["name"]=i['name']
+#                 d2['quantity']=i['quantity']
+#         l.extend([d,d2])
+# print(l)
                 
-with open("./inventory.json",'w',encoding='utf-8')as inv_file :
-    json.dump(l,inv_file,indent=4,ensure_ascii=False)
+# with open("./inventory.json",'w',encoding='utf-8')as inv_file :
+#     json.dump(l,inv_file,indent=4,ensure_ascii=False)
     
+# ## Question = 11 ===>  Convert CSV to JSON.
+
+# import csv,json
+# with open("./students11.csv",'r',encoding='utf-8',newline='')as file :
+#     li=[]
+#     reader = csv.DictReader(file)
+#     for i in reader: 
+#         i['marks'] = int(i['marks'])
+#         li.append(i)
+#     # print(li)
+# with open('./students11.json','w',encoding='utf-8') as stu_file :
+#     json.dump(li,stu_file,indent=4,ensure_ascii=False)
+    
+# ## Question = 12  ===> Convert JSON to CSV.
+
+# import csv,json
+
+# with open('./employees.json','r',encoding='utf-8') as file :
+#     with open('./employees11.csv','w',encoding='utf-8',newline='') as emp_file :
+#         writer = csv.writer(emp_file)
+#         l=[]
+#         read = json.load(file)
+#         for j,k in read[0].items():
+#             l.append(j)
+#         writer.writerow(l)
+#         for m in range(len(read)):
+#             kl=[] 
+#             for l in read[m].values():
+#                 kl.append(l)
+#             writer.writerows([kl])
+# print(kl)
+    
+
+
+# ## Question = 13  ===> Generate a Department-wise Salary Summary
+    
+# import json,csv
+# with open("./employee13.csv",'r',encoding="utf-8") as file :
+#     ds={}
+#     read = csv.DictReader(file)
+#     for i in read :
+#         t=0
+#         if i['department'] in ds :
+#             ds[i['department']]['count']+=1
+#             ds[i['department']]['total_salary']+=int(i['salary'])
+#         else:
+#             ds[i['department']]={"count": 1, "total_salary": int(i['salary'])} 
+        
+# print(ds)
+
+
+
+
+
+# ## Question = 14 ===> Generate a Student Result Report
+
+# import json,csv
+# with open('./result.json','r',encoding='utf-8') as file :
+#     l=[['name','total','average','result']]
+#     read = json.load(file)
+#     for i in read:
+#         t=[]
+#         total=0
+#         c=0
+#         a="pass"
+#         for b in i['marks'].values():
+#             if b < 40:
+#                 a="fail"
+#             total+=b
+#             c+=1
+#         avg=total/c
+#         t.append(i['name'])
+#         t.append(total)
+#         t.append(avg)
+#         t.append(a)
+#         l.append(t)
+
+#         print(t)
+            
+# with open('./report.csv','w',encoding='utf-8',newline='') as csv_file:
+#     writer=csv.writer(csv_file)
+#     writer.writerows(l)
+
+
+
+
+# ## Question = 15 
+
+# {
+#     "products": {
+#         "P101": {"name": "Pen", "quantity_sold": 8, "revenue": 80},
+#         "P102": {"name": "Notebook", "quantity_sold": 2, "revenue": 100}
+#     },
+#     "total_revenue": 180
+# }
+# import csv,json
+# d={}
+# file = open('./sales.csv','r',encoding='utf=-8')
+# pro_file = open('./product15.json','r',encoding='utf-8')
+# readjson = json.load(pro_file)
+# print(readjson)
+# readcsv = csv.reader(file)
+# d['products']=readjson
+# # d['products']['']['quantity_sold']=8
+# for i in readcsv:
+#     # if i not in 
+#         # d['products']=i
+#     print(i[1])
+# print(d)
+
+
+
+
+
+
+
+
+
