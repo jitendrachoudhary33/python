@@ -135,5 +135,37 @@
 
 #### Question = 13 
 
+# Create a dictionary of products and their stock quantities.
+#  Use items() to print the products with stock below 10. 
+# Then find the total stock using values().
 
+# d={"pen":20,"pencil":25,"keyboard":28,"book":9,"mouse":8}
+# t=0
+# l=[]
+# for i,j in d.items():
+#     t+=j
+#     if j<10:
+#         l.append(i)
+# a,b=l
+# print(f"Total stock is {t} Items less than 10 are {a} & {b}")
+
+
+#### Question = 14 
+
+# Write a menu-driven program with these options:
+#  search a contact using get(), show all names using keys(), 
+# show all contacts using items(), delete all contacts using clear() and exit.
+
+# a=int(input("""Enter choice number :
+#                     1 --> pizza
+#                     2 --> burger
+#                     3 --> juice :: """))
+# d={"1":"pizza","2":"burger","3":"juice"}
+# print(d.get(f"{str(a)}","Not found ."))
+# for i in d.keys():
+#     print(i)
+# for i,j in d.items():
+#     print(i,":",j)
+# d.clear()
+# print(d)
 
