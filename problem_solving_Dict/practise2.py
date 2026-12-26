@@ -204,4 +204,114 @@
 
 # ### Question = 22 
 
+# a={11 ,12 ,13 ,12}
+# b={13,14,15}
+# print(f"Guests : {len(a|b)}")
+
+# ### Question = 23 
+
+# a={41 ,42 ,41 ,43 ,42 ,44, 45}
+# print(f"Readers : {len(a)}")
+
+# ### Question = 24 
+
+# a={701 ,703 ,707, 709}
+# t=int(input("Enter a number : "))
+# if t in a :
+#     print("Ready.")
+# else:
+#     print("Pending.")
+ 
+# ### Question = 25 
+
+# a={"Riya":78,"Aman":91,"Neha":84}
+# print(a["Neha"])
+
+# ### Question = 26 
+
+# a={"pen":10,"file":25,"bag":400}
+# n=input("Enter target : ")
+# print(a.get(n,"Not found"))
+
+# ### Question = 27 
+
+# a={"pen":8,"pencil":12,"eraser":5}
+# a['pencil']=18
+# a['pencil']=6
+# print(a)
+
+# ### Question = 28 
+
+# a={"Ira":75,"Dev":88,"Noor":93}
+# m=0
+# for i,j in a.items():
+#     if j>m:
+#         m=j
+#         n=i
+# print(f"""Name = {n}
+# Score = {m}""")
+
+# ### Qquestion = 29 
+
+# n=input("Enter a string : ").strip().split(" ")
+# d={}
+# for i in n :
+#     if i not in d :
+#         d[i]=1
+#     else:d[i]+=1
+# print(d)
+
+# ### Question = 30 
+
+# n=input("Enter a string : ").strip().split(" ")
+# t=input("Enter a name : ")
+# c=0
+# for i in n :
+#     if i==t:
+#         c+=1
+# print("Votes =",c)
+
+# ### Question = 31 
+
+# a=(14 ,8 ,20 ,9)
+# print(f"""Frist = {a[0]}
+# Last = {a[-1]}""")
+
+# ### Question = 32
+
+# a=(15,8,2026)
+# day,month,year = (a)
+# print(f"""Day = {day}
+# Month = {month}
+# Year = {year}""")
+
+# ### Question = 33 
+
+# a=(4 ,7 ,2 ,8 ,9)
+# print(a[0:3])
+
+# ### Question = 35 
+
+# a=(7 ,8 ,9 ,8 ,6 ,8)
+# t=int(input("Ener a target : "))
+# c=0
+# for i in a :
+#     if i==t:
+#         c+=1
+# print("Pairs :",c)
+
+# a=(20,40,60,40)
+# t=int(input("Enter a target value : "))
+# try:
+#     print(a.index(t))
+# except ValueError:
+#     print(-1)
+
+# A=(20 ,40 ,60 ,40)
+# target = 45
+# if target in A:
+#     print(A.index(target))
+# else:
+#     print(-1)    
+
 
