@@ -166,6 +166,8 @@
 #     print(i)
 # for i,j in d.items():
 #     print(i,":",j)
-# d.clear()
 # print(d)
+
+
+
 
