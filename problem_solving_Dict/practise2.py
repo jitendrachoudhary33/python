@@ -225,7 +225,9 @@
 # ### Question = 25 
 
 # a={"Riya":78,"Aman":91,"Neha":84}
-# print(a["Neha"])
+# # n=input("Enter target : ")
+# print(a.get('Neha',"Not found."))
+# print(a.get(n,"Not found."))
 
 # ### Question = 26 
 
@@ -236,8 +238,10 @@
 # ### Question = 27 
 
 # a={"pen":8,"pencil":12,"eraser":5}
-# a['pencil']=18
-# a['pencil']=6
+# b={'pencil':6}
+# for i,j in a.items():
+#     if i in b :
+#         a[i]+=b[i]
 # print(a)
 
 # ### Question = 28 
@@ -288,7 +292,7 @@
 # ### Question = 33 
 
 # a=(4 ,7 ,2 ,8 ,9)
-# print(a[0:3])
+# print(a[0:3:2])
 
 # ### Question = 35 
 
@@ -313,5 +317,17 @@
 #     print(A.index(target))
 # else:
 #     print(-1)    
+
+### Queston = 36 
+
+# c=(32 ,25 ,29 ,25 ,31)
+# a=0
+# for i in c :
+#     if i == min(c):
+#         a+=1
+#         n=i
+# print(n,a)
+
+
 
 
